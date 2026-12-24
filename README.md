@@ -13,7 +13,7 @@ I build open-source tools for people who work with AI coding agents, and Mac app
 - **[PhoneDock](https://github.com/sushilk1991/phonedock)**: lets coding agents use Android emulators, iOS simulators, and real phones. It's a Mac app with an MCP server, a CLI, and SDKs. [Website](https://sushilk1991.github.io/phonedock/)
 - **[yoyo](https://github.com/sushilk1991/yoyo)**: a small CLI that lets coding agents call each other, so Claude can write and Codex can review. It's one Python file with no dependencies.
 - **[Wisp](https://github.com/sushilk1991/wisp)**: interactive animation that your coding agent builds as one readable JSON file, with a CLI that checks the result. [Try it in the browser](https://sushilk1991.github.io/wisp/)
-- **[Coreader](https://github.com/sushilk1991/co-reader)**: a reading app for Mac. EPUB, PDF, MOBI, and articles sit on one shelf, notes stay as plain Markdown, and the AI panel runs on the agent apps you already have.
+- **[Mastisk](https://github.com/sushilk1991/mastisk)**: a personal knowledge wiki with 24/7 research agents (Claude, Ollama, iCloud, and a PWA), now including Coreader.
 - **[know](https://github.com/sushilk1991/know-cli)**: gives AI coding agents the code they need in three tiers (map, context, deep), so they read less of what they don't.
 - **[baton](https://github.com/sushilk1991/baton)**: queues heavy jobs such as browser renders, video encodes, and local ML across every agent on one machine.
 
@@ -28,4 +28,4 @@ I build open-source tools for people who work with AI coding agents, and Mac app
 
 `brew install --cask sushilk1991/tap/velora`
 
-Get PhoneDock from its [latest release](https://github.com/sushilk1991/phonedock/releases/latest) and Coreader from its [latest release](https://github.com/sushilk1991/co-reader/releases/latest).
+Get PhoneDock from its [latest release](https://github.com/sushilk1991/phonedock/releases/latest).
