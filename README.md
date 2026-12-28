@@ -14,7 +14,7 @@ I build open-source tools for people who work with AI coding agents, and Mac app
 - **[yoyo](https://github.com/sushilk1991/yoyo)**: a small CLI that lets coding agents call each other, so Claude can write and Codex can review. It's one Python file with no dependencies.
 - **[Wisp](https://github.com/sushilk1991/wisp)**: interactive animation that your coding agent builds as one readable JSON file, with a CLI that checks the result. [Try it in the browser](https://sushilk1991.github.io/wisp/)
 - **[Mastisk](https://github.com/sushilk1991/mastisk)**: a personal knowledge wiki with 24/7 research agents (Claude, Ollama, iCloud, and a PWA), now including Coreader.
-- **[know](https://github.com/sushilk1991/know-cli)**: gives AI coding agents the code they need in three tiers (map, context, deep), so they read less of what they don't.
+- **[know](https://github.com/sushilk1991/know-cli)** *(retired)*: built to give coding agents tiered code search (map, context, deep). Killed because modern coding agents already navigate code faster and cheaper on their own.
 - **[baton](https://github.com/sushilk1991/baton)**: queues heavy jobs such as browser renders, video encodes, and local ML across every agent on one machine.
 
 ## Shipping cadence
